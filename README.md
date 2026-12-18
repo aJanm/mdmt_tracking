@@ -2,6 +2,10 @@
 
 This package contains the inference, component ablation, detector-cache control, and evaluation code used in the revision. The supported inference seeds are 0, 3, and 4. The supplied code completed an end-to-end seed-0 validation with all 28 prediction files and metrics matching the controlled experiment.
 
+## Release files
+
+The reproducibility bundle and selected detector checkpoints are attached to the [R2 revision release](https://github.com/aJanm/mdmt_tracking/releases/tag/r2-revision-2026-12-18). The MDMT benchmark data are not redistributed.
+
 ## Environment
 
 The verified inference environment uses Python 3.9.25, PyTorch 1.11.0+cu113, torchvision 0.12.0+cu113, MMCV 1.5.0, MMDetection 2.22.0, NumPy 1.26.4, and OpenCV 4.9.0. Install a matching CUDA 11.3 PyTorch/MMCV stack, then install the remaining dependencies from `requirements.txt`. Supplementary Material S1 supplies `metadata/pip_freeze.txt`, which records the captured environment. The supplied `runtime_overlay/mmtrack` contains the custom tracker and inference API used for first-frame identity initialization. Put this version first on the Python module path through the supplied launcher.
