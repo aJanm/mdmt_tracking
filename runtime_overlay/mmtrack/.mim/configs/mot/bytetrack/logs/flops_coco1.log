@@ -1,0 +1,330 @@
+FasterRCNN(
+  46.742 M, 100.000% Params, 219.758 GFLOPs, 100.000% FLOPs, 
+  (backbone): ResNet(
+    23.283 M, 49.811% Params, 88.281 GFLOPs, 40.172% FLOPs, 
+    (conv1): Conv2d(0.0 M, 0.000% Params, 2.529 GFLOPs, 1.151% FLOPs, 3, 64, kernel_size=(7, 7), stride=(2, 2), padding=(3, 3), bias=False)
+    (bn1): BatchNorm2d(0.0 M, 0.000% Params, 0.034 GFLOPs, 0.016% FLOPs, 64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (relu): ReLU(0.0 M, 0.000% Params, 0.017 GFLOPs, 0.008% FLOPs, inplace=True)
+    (maxpool): MaxPool2d(0.0 M, 0.000% Params, 0.017 GFLOPs, 0.008% FLOPs, kernel_size=3, stride=2, padding=1, dilation=1, ceil_mode=False)
+    (layer1): ResLayer(
+      0.0 M, 0.000% Params, 14.58 GFLOPs, 6.634% FLOPs, 
+      (0): Bottleneck(
+        0.0 M, 0.000% Params, 5.066 GFLOPs, 2.305% FLOPs, 
+        (conv1): Conv2d(0.0 M, 0.000% Params, 0.275 GFLOPs, 0.125% FLOPs, 64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.0 M, 0.000% Params, 0.009 GFLOPs, 0.004% FLOPs, 64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.0 M, 0.000% Params, 2.477 GFLOPs, 1.127% FLOPs, 64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.0 M, 0.000% Params, 0.009 GFLOPs, 0.004% FLOPs, 64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.0 M, 0.000% Params, 1.101 GFLOPs, 0.501% FLOPs, 64, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.0 M, 0.000% Params, 0.034 GFLOPs, 0.016% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.026 GFLOPs, 0.012% FLOPs, inplace=True)
+        (downsample): Sequential(
+          0.0 M, 0.000% Params, 1.135 GFLOPs, 0.517% FLOPs, 
+          (0): Conv2d(0.0 M, 0.000% Params, 1.101 GFLOPs, 0.501% FLOPs, 64, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (1): BatchNorm2d(0.0 M, 0.000% Params, 0.034 GFLOPs, 0.016% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        )
+      )
+      (1): Bottleneck(
+        0.0 M, 0.000% Params, 4.757 GFLOPs, 2.165% FLOPs, 
+        (conv1): Conv2d(0.0 M, 0.000% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.0 M, 0.000% Params, 0.009 GFLOPs, 0.004% FLOPs, 64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.0 M, 0.000% Params, 2.477 GFLOPs, 1.127% FLOPs, 64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.0 M, 0.000% Params, 0.009 GFLOPs, 0.004% FLOPs, 64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.0 M, 0.000% Params, 1.101 GFLOPs, 0.501% FLOPs, 64, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.0 M, 0.000% Params, 0.034 GFLOPs, 0.016% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.026 GFLOPs, 0.012% FLOPs, inplace=True)
+      )
+      (2): Bottleneck(
+        0.0 M, 0.000% Params, 4.757 GFLOPs, 2.165% FLOPs, 
+        (conv1): Conv2d(0.0 M, 0.000% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.0 M, 0.000% Params, 0.009 GFLOPs, 0.004% FLOPs, 64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.0 M, 0.000% Params, 2.477 GFLOPs, 1.127% FLOPs, 64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.0 M, 0.000% Params, 0.009 GFLOPs, 0.004% FLOPs, 64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.0 M, 0.000% Params, 1.101 GFLOPs, 0.501% FLOPs, 64, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.0 M, 0.000% Params, 0.034 GFLOPs, 0.016% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.026 GFLOPs, 0.012% FLOPs, inplace=True)
+      )
+    )
+    (layer2): ResLayer(
+      1.22 M, 2.609% Params, 22.211 GFLOPs, 10.107% FLOPs, 
+      (0): Bottleneck(
+        0.379 M, 0.812% Params, 8.058 GFLOPs, 3.667% FLOPs, 
+        (conv1): Conv2d(0.033 M, 0.070% Params, 2.202 GFLOPs, 1.002% FLOPs, 256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.0 M, 0.001% Params, 0.017 GFLOPs, 0.008% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.147 M, 0.315% Params, 2.477 GFLOPs, 1.127% FLOPs, 128, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.0 M, 0.001% Params, 0.004 GFLOPs, 0.002% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.066 M, 0.140% Params, 1.101 GFLOPs, 0.501% FLOPs, 128, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.001 M, 0.002% Params, 0.017 GFLOPs, 0.008% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.019 GFLOPs, 0.009% FLOPs, inplace=True)
+        (downsample): Sequential(
+          0.132 M, 0.283% Params, 2.219 GFLOPs, 1.010% FLOPs, 
+          (0): Conv2d(0.131 M, 0.280% Params, 2.202 GFLOPs, 1.002% FLOPs, 256, 512, kernel_size=(1, 1), stride=(2, 2), bias=False)
+          (1): BatchNorm2d(0.001 M, 0.002% Params, 0.017 GFLOPs, 0.008% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        )
+      )
+      (1): Bottleneck(
+        0.28 M, 0.599% Params, 4.718 GFLOPs, 2.147% FLOPs, 
+        (conv1): Conv2d(0.066 M, 0.140% Params, 1.101 GFLOPs, 0.501% FLOPs, 512, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.0 M, 0.001% Params, 0.004 GFLOPs, 0.002% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.147 M, 0.315% Params, 2.477 GFLOPs, 1.127% FLOPs, 128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.0 M, 0.001% Params, 0.004 GFLOPs, 0.002% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.066 M, 0.140% Params, 1.101 GFLOPs, 0.501% FLOPs, 128, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.001 M, 0.002% Params, 0.017 GFLOPs, 0.008% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.013 GFLOPs, 0.006% FLOPs, inplace=True)
+      )
+      (2): Bottleneck(
+        0.28 M, 0.599% Params, 4.718 GFLOPs, 2.147% FLOPs, 
+        (conv1): Conv2d(0.066 M, 0.140% Params, 1.101 GFLOPs, 0.501% FLOPs, 512, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.0 M, 0.001% Params, 0.004 GFLOPs, 0.002% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.147 M, 0.315% Params, 2.477 GFLOPs, 1.127% FLOPs, 128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.0 M, 0.001% Params, 0.004 GFLOPs, 0.002% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.066 M, 0.140% Params, 1.101 GFLOPs, 0.501% FLOPs, 128, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.001 M, 0.002% Params, 0.017 GFLOPs, 0.008% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.013 GFLOPs, 0.006% FLOPs, inplace=True)
+      )
+      (3): Bottleneck(
+        0.28 M, 0.599% Params, 4.718 GFLOPs, 2.147% FLOPs, 
+        (conv1): Conv2d(0.066 M, 0.140% Params, 1.101 GFLOPs, 0.501% FLOPs, 512, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.0 M, 0.001% Params, 0.004 GFLOPs, 0.002% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.147 M, 0.315% Params, 2.477 GFLOPs, 1.127% FLOPs, 128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.0 M, 0.001% Params, 0.004 GFLOPs, 0.002% FLOPs, 128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.066 M, 0.140% Params, 1.101 GFLOPs, 0.501% FLOPs, 128, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.001 M, 0.002% Params, 0.017 GFLOPs, 0.008% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.013 GFLOPs, 0.006% FLOPs, inplace=True)
+      )
+    )
+    (layer3): ResLayer(
+      7.098 M, 15.186% Params, 31.513 GFLOPs, 14.340% FLOPs, 
+      (0): Bottleneck(
+        1.512 M, 3.236% Params, 8.02 GFLOPs, 3.649% FLOPs, 
+        (conv1): Conv2d(0.131 M, 0.280% Params, 2.202 GFLOPs, 1.002% FLOPs, 512, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.001% Params, 0.009 GFLOPs, 0.004% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.59 M, 1.262% Params, 2.477 GFLOPs, 1.127% FLOPs, 256, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.002 M, 0.004% Params, 0.009 GFLOPs, 0.004% FLOPs, 1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.01 GFLOPs, 0.004% FLOPs, inplace=True)
+        (downsample): Sequential(
+          0.526 M, 1.126% Params, 2.211 GFLOPs, 1.006% FLOPs, 
+          (0): Conv2d(0.524 M, 1.122% Params, 2.202 GFLOPs, 1.002% FLOPs, 512, 1024, kernel_size=(1, 1), stride=(2, 2), bias=False)
+          (1): BatchNorm2d(0.002 M, 0.004% Params, 0.009 GFLOPs, 0.004% FLOPs, 1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        )
+      )
+      (1): Bottleneck(
+        1.117 M, 2.390% Params, 4.699 GFLOPs, 2.138% FLOPs, 
+        (conv1): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 1024, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.59 M, 1.262% Params, 2.477 GFLOPs, 1.127% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.002 M, 0.004% Params, 0.009 GFLOPs, 0.004% FLOPs, 1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.006 GFLOPs, 0.003% FLOPs, inplace=True)
+      )
+      (2): Bottleneck(
+        1.117 M, 2.390% Params, 4.699 GFLOPs, 2.138% FLOPs, 
+        (conv1): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 1024, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.59 M, 1.262% Params, 2.477 GFLOPs, 1.127% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.002 M, 0.004% Params, 0.009 GFLOPs, 0.004% FLOPs, 1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.006 GFLOPs, 0.003% FLOPs, inplace=True)
+      )
+      (3): Bottleneck(
+        1.117 M, 2.390% Params, 4.699 GFLOPs, 2.138% FLOPs, 
+        (conv1): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 1024, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.59 M, 1.262% Params, 2.477 GFLOPs, 1.127% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.002 M, 0.004% Params, 0.009 GFLOPs, 0.004% FLOPs, 1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.006 GFLOPs, 0.003% FLOPs, inplace=True)
+      )
+      (4): Bottleneck(
+        1.117 M, 2.390% Params, 4.699 GFLOPs, 2.138% FLOPs, 
+        (conv1): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 1024, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.59 M, 1.262% Params, 2.477 GFLOPs, 1.127% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.002 M, 0.004% Params, 0.009 GFLOPs, 0.004% FLOPs, 1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.006 GFLOPs, 0.003% FLOPs, inplace=True)
+      )
+      (5): Bottleneck(
+        1.117 M, 2.390% Params, 4.699 GFLOPs, 2.138% FLOPs, 
+        (conv1): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 1024, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(0.59 M, 1.262% Params, 2.477 GFLOPs, 1.127% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.001% Params, 0.002 GFLOPs, 0.001% FLOPs, 256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(0.262 M, 0.561% Params, 1.101 GFLOPs, 0.501% FLOPs, 256, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.002 M, 0.004% Params, 0.009 GFLOPs, 0.004% FLOPs, 1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.006 GFLOPs, 0.003% FLOPs, inplace=True)
+      )
+    )
+    (layer4): ResLayer(
+      14.965 M, 32.015% Params, 17.379 GFLOPs, 7.908% FLOPs, 
+      (0): Bottleneck(
+        6.04 M, 12.921% Params, 8.001 GFLOPs, 3.641% FLOPs, 
+        (conv1): Conv2d(0.524 M, 1.122% Params, 2.202 GFLOPs, 1.002% FLOPs, 1024, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.002% Params, 0.004 GFLOPs, 0.002% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(2.359 M, 5.047% Params, 2.477 GFLOPs, 1.127% FLOPs, 512, 512, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.002% Params, 0.001 GFLOPs, 0.000% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(1.049 M, 2.243% Params, 1.101 GFLOPs, 0.501% FLOPs, 512, 2048, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.004 M, 0.009% Params, 0.004 GFLOPs, 0.002% FLOPs, 2048, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.005 GFLOPs, 0.002% FLOPs, inplace=True)
+        (downsample): Sequential(
+          2.101 M, 4.495% Params, 2.206 GFLOPs, 1.004% FLOPs, 
+          (0): Conv2d(2.097 M, 4.487% Params, 2.202 GFLOPs, 1.002% FLOPs, 1024, 2048, kernel_size=(1, 1), stride=(2, 2), bias=False)
+          (1): BatchNorm2d(0.004 M, 0.009% Params, 0.004 GFLOPs, 0.002% FLOPs, 2048, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        )
+      )
+      (1): Bottleneck(
+        4.463 M, 9.547% Params, 4.689 GFLOPs, 2.134% FLOPs, 
+        (conv1): Conv2d(1.049 M, 2.243% Params, 1.101 GFLOPs, 0.501% FLOPs, 2048, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.002% Params, 0.001 GFLOPs, 0.000% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(2.359 M, 5.047% Params, 2.477 GFLOPs, 1.127% FLOPs, 512, 512, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.002% Params, 0.001 GFLOPs, 0.000% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(1.049 M, 2.243% Params, 1.101 GFLOPs, 0.501% FLOPs, 512, 2048, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.004 M, 0.009% Params, 0.004 GFLOPs, 0.002% FLOPs, 2048, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.003 GFLOPs, 0.001% FLOPs, inplace=True)
+      )
+      (2): Bottleneck(
+        4.463 M, 9.547% Params, 4.689 GFLOPs, 2.134% FLOPs, 
+        (conv1): Conv2d(1.049 M, 2.243% Params, 1.101 GFLOPs, 0.501% FLOPs, 2048, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn1): BatchNorm2d(0.001 M, 0.002% Params, 0.001 GFLOPs, 0.000% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv2): Conv2d(2.359 M, 5.047% Params, 2.477 GFLOPs, 1.127% FLOPs, 512, 512, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (bn2): BatchNorm2d(0.001 M, 0.002% Params, 0.001 GFLOPs, 0.000% FLOPs, 512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (conv3): Conv2d(1.049 M, 2.243% Params, 1.101 GFLOPs, 0.501% FLOPs, 512, 2048, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn3): BatchNorm2d(0.004 M, 0.009% Params, 0.004 GFLOPs, 0.002% FLOPs, 2048, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (relu): ReLU(0.0 M, 0.000% Params, 0.003 GFLOPs, 0.001% FLOPs, inplace=True)
+      )
+    )
+  )
+  init_cfg={'type': 'Pretrained', 'checkpoint': 'torchvision://resnet50'}
+  (neck): FPN_CARAFE(
+    8.95 M, 19.147% Params, 64.05 GFLOPs, 29.145% FLOPs, 
+    (relu): ReLU(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+    (lateral_convs): ModuleList(
+      5.703 M, 12.201% Params, 9.569 GFLOPs, 4.354% FLOPs, 
+      (0): ConvModule(
+        0.066 M, 0.141% Params, 4.421 GFLOPs, 2.012% FLOPs, 
+        (conv): Conv2d(0.066 M, 0.141% Params, 4.421 GFLOPs, 2.012% FLOPs, 256, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (1): ConvModule(
+        0.131 M, 0.281% Params, 2.206 GFLOPs, 1.004% FLOPs, 
+        (conv): Conv2d(0.131 M, 0.281% Params, 2.206 GFLOPs, 1.004% FLOPs, 512, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (2): ConvModule(
+        0.262 M, 0.561% Params, 1.102 GFLOPs, 0.501% FLOPs, 
+        (conv): Conv2d(0.262 M, 0.561% Params, 1.102 GFLOPs, 0.501% FLOPs, 1024, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (3): ConvModule(
+        0.525 M, 1.122% Params, 0.551 GFLOPs, 0.251% FLOPs, 
+        (conv): Conv2d(0.525 M, 1.122% Params, 0.551 GFLOPs, 0.251% FLOPs, 2048, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (4): ConvModule(
+        4.719 M, 10.095% Params, 1.288 GFLOPs, 0.586% FLOPs, 
+        (conv): Conv2d(4.719 M, 10.095% Params, 1.288 GFLOPs, 0.586% FLOPs, 2048, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+      )
+    )
+    (fpn_convs): ModuleList(
+      2.95 M, 6.312% Params, 52.826 GFLOPs, 24.038% FLOPs, 
+      (0): ConvModule(
+        0.59 M, 1.262% Params, 39.653 GFLOPs, 18.044% FLOPs, 
+        (conv): Conv2d(0.59 M, 1.262% Params, 39.653 GFLOPs, 18.044% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (1): ConvModule(
+        0.59 M, 1.262% Params, 9.913 GFLOPs, 4.511% FLOPs, 
+        (conv): Conv2d(0.59 M, 1.262% Params, 9.913 GFLOPs, 4.511% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (2): ConvModule(
+        0.59 M, 1.262% Params, 2.478 GFLOPs, 1.128% FLOPs, 
+        (conv): Conv2d(0.59 M, 1.262% Params, 2.478 GFLOPs, 1.128% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (3): ConvModule(
+        0.59 M, 1.262% Params, 0.62 GFLOPs, 0.282% FLOPs, 
+        (conv): Conv2d(0.59 M, 1.262% Params, 0.62 GFLOPs, 0.282% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (4): ConvModule(
+        0.59 M, 1.262% Params, 0.161 GFLOPs, 0.073% FLOPs, 
+        (conv): Conv2d(0.59 M, 1.262% Params, 0.161 GFLOPs, 0.073% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+    )
+    (upsample_modules): ModuleList(
+      0.297 M, 0.635% Params, 1.655 GFLOPs, 0.753% FLOPs, 
+      (0): CARAFEPack(
+        0.074 M, 0.159% Params, 1.246 GFLOPs, 0.567% FLOPs, 
+        (channel_compressor): Conv2d(0.016 M, 0.035% Params, 0.276 GFLOPs, 0.126% FLOPs, 256, 64, kernel_size=(1, 1), stride=(1, 1))
+        (content_encoder): Conv2d(0.058 M, 0.123% Params, 0.969 GFLOPs, 0.441% FLOPs, 64, 100, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (1): CARAFEPack(
+        0.074 M, 0.159% Params, 0.311 GFLOPs, 0.142% FLOPs, 
+        (channel_compressor): Conv2d(0.016 M, 0.035% Params, 0.069 GFLOPs, 0.031% FLOPs, 256, 64, kernel_size=(1, 1), stride=(1, 1))
+        (content_encoder): Conv2d(0.058 M, 0.123% Params, 0.242 GFLOPs, 0.110% FLOPs, 64, 100, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (2): CARAFEPack(
+        0.074 M, 0.159% Params, 0.078 GFLOPs, 0.035% FLOPs, 
+        (channel_compressor): Conv2d(0.016 M, 0.035% Params, 0.017 GFLOPs, 0.008% FLOPs, 256, 64, kernel_size=(1, 1), stride=(1, 1))
+        (content_encoder): Conv2d(0.058 M, 0.123% Params, 0.061 GFLOPs, 0.028% FLOPs, 64, 100, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (3): CARAFEPack(
+        0.074 M, 0.159% Params, 0.02 GFLOPs, 0.009% FLOPs, 
+        (channel_compressor): Conv2d(0.016 M, 0.035% Params, 0.004 GFLOPs, 0.002% FLOPs, 256, 64, kernel_size=(1, 1), stride=(1, 1))
+        (content_encoder): Conv2d(0.058 M, 0.123% Params, 0.016 GFLOPs, 0.007% FLOPs, 64, 100, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+    )
+  )
+  (rpn_head): RPNHead(
+    0.598 M, 1.279% Params, 53.516 GFLOPs, 24.352% FLOPs, 
+    (loss_cls): CrossEntropyLoss(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, avg_non_ignore=False)
+    (loss_bbox): L1Loss(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+    (rpn_conv): Conv2d(0.59 M, 1.262% Params, 52.826 GFLOPs, 24.038% FLOPs, 256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (rpn_cls): Conv2d(0.002 M, 0.003% Params, 0.138 GFLOPs, 0.063% FLOPs, 256, 6, kernel_size=(1, 1), stride=(1, 1))
+    (rpn_reg): Conv2d(0.006 M, 0.013% Params, 0.552 GFLOPs, 0.251% FLOPs, 256, 24, kernel_size=(1, 1), stride=(1, 1))
+  )
+  init_cfg={'type': 'Normal', 'layer': 'Conv2d', 'std': 0.01}
+  (roi_head): StandardRoIHead(
+    13.912 M, 29.763% Params, 13.912 GFLOPs, 6.331% FLOPs, 
+    (bbox_roi_extractor): SingleRoIExtractor(
+      0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, 
+      (roi_layers): ModuleList(
+        0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, 
+        (0): RoIAlign(output_size=(7, 7), spatial_scale=0.25, sampling_ratio=0, pool_mode=avg, aligned=True, use_torchvision=False)
+        (1): RoIAlign(output_size=(7, 7), spatial_scale=0.125, sampling_ratio=0, pool_mode=avg, aligned=True, use_torchvision=False)
+        (2): RoIAlign(output_size=(7, 7), spatial_scale=0.0625, sampling_ratio=0, pool_mode=avg, aligned=True, use_torchvision=False)
+        (3): RoIAlign(output_size=(7, 7), spatial_scale=0.03125, sampling_ratio=0, pool_mode=avg, aligned=True, use_torchvision=False)
+      )
+    )
+    (bbox_head): Shared2FCBBoxHead(
+      13.912 M, 29.763% Params, 13.912 GFLOPs, 6.331% FLOPs, 
+      (loss_cls): CrossEntropyLoss(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, avg_non_ignore=False)
+      (loss_bbox): L1Loss(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+      (fc_cls): Linear(0.004 M, 0.009% Params, 0.004 GFLOPs, 0.002% FLOPs, in_features=1024, out_features=4, bias=True)
+      (fc_reg): Linear(0.012 M, 0.026% Params, 0.012 GFLOPs, 0.006% FLOPs, in_features=1024, out_features=12, bias=True)
+      (shared_convs): ModuleList(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+      (shared_fcs): ModuleList(
+        13.896 M, 29.728% Params, 13.894 GFLOPs, 6.322% FLOPs, 
+        (0): Linear(12.846 M, 27.483% Params, 12.845 GFLOPs, 5.845% FLOPs, in_features=12544, out_features=1024, bias=True)
+        (1): Linear(1.05 M, 2.245% Params, 1.049 GFLOPs, 0.477% FLOPs, in_features=1024, out_features=1024, bias=True)
+      )
+      (cls_convs): ModuleList(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+      (cls_fcs): ModuleList(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+      (reg_convs): ModuleList(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+      (reg_fcs): ModuleList(0.0 M, 0.000% Params, 0.0 GFLOPs, 0.000% FLOPs, )
+      (relu): ReLU(0.0 M, 0.000% Params, 0.002 GFLOPs, 0.001% FLOPs, inplace=True)
+    )
+    init_cfg=[{'type': 'Normal', 'std': 0.01, 'override': {'name': 'fc_cls'}}, {'type': 'Normal', 'std': 0.001, 'override': {'name': 'fc_reg'}}, {'type': 'Xavier', 'distribution': 'uniform', 'override': [{'name': 'shared_fcs'}, {'name': 'cls_fcs'}, {'name': 'reg_fcs'}]}]
+  )
+)/data/zoujian/miniconda3/envs/mdmt/lib/python3.8/site-packages/mmcv/__init__.py:20: UserWarning: On January 1, 2023, MMCV will release v2.0.0, in which it will remove components related to the training process and add a data transformation module. In addition, it will rename the package names mmcv to mmcv-lite and mmcv-full to mmcv. See https://github.com/open-mmlab/mmcv/blob/master/docs/en/compatibility.md for more details.
+  warnings.warn(
+/data/zoujian/miniconda3/envs/mdmt/lib/python3.8/site-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.16.5 and <1.23.0 is required for this version of SciPy (detected version 1.24.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+
+==============================
+Use size divisor set input shape from (3, 1333, 800) to (3, 1344, 800)
+
+==============================
+Input shape: (3, 1344, 800)
+Flops: 219.76 GFLOPs
+Params: 46.74 M
+==============================
+!!!Please be cautious if you use the results in papers. You may need to check if all ops are supported and verify that the flops computation is correct.

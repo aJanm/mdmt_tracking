@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.pth
+results/
+checks/
+shared_detector_outputs/
